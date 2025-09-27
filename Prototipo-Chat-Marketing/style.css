@@ -1,0 +1,109 @@
+/* ==================== GERAL ==================== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9; /* cor de fundo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* ocupa a tela inteira */
+  margin: 0;
+}
+
+.chat-container {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 420px; /* largura fixa */
+  max-width: 95%; /* adapta em telas menores */
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* ==================== ÁREA DE CHAT ==================== */
+.chat-box {
+  flex: 1; /* ocupa o máximo de espaço disponível */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fafafa;
+  overflow-y: auto; /* barra de rolagem quando precisar */
+  max-height: 400px; /* altura máxima */
+}
+
+/* ==================== MENSAGENS ==================== */
+/* Formato geral das mensagens */
+.user-msg, .bot-msg {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px; /* espaço entre avatar e texto */
+  margin: 6px 0;
+  max-width: 80%; /* largura máxima */
+}
+
+/* Mensagem do usuário (vai para a direita) */
+.user-msg {
+  margin-left: auto; /* joga para a direita */
+  flex-direction: row-reverse; /* avatar do lado direito */
+}
+
+/* Estilo do balão do usuário */
+.user-msg p {
+  background: #007bff; /* azul */
+  color: white;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+
+/* Estilo do balão do bot */
+.bot-msg p {
+  background: #f0f0f0; /* cinza */
+  padding: 8px 12px;
+  border-radius: 12px;
+  color: #333;
+}
+
+/* Avatares */
+.user-msg img, .bot-msg img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%; /* deixa a imagem redonda */
+}
+
+/* ==================== ÁREA DE INPUT ==================== */
+.input-container {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* Caixa de texto */
+textarea {
+  flex: 1; /* ocupa todo o espaço disponível */
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  font-size: 14px;
+}
+
+/* Botão */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #0056b3; /* cor mais escura ao passar o mouse */
+}
